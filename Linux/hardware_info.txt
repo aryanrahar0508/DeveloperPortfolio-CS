@@ -1,0 +1,4 @@
+		total        used        free      shared     buffers
+Mem:              11G         11G        332M         34M        1.3M
+-/+ buffers/cache:            11G        334M
+Swap:             12G        4.6G        7.3G
